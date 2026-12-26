@@ -1,0 +1,50 @@
+# Runs the channel's games in a real browser and saves pictures to shots/, so they can be looked at before going live.
+name: Shoot
+on:
+  push:
+    branches: ['claude/project-thread-48i2sx']
+    paths: ['ci/request.json']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { jobs: '${{ steps.r.outputs.jobs }}', id: '${{ steps.r.outputs.id }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: |
+          echo "jobs=$(jq -c .jobs ci/request.json)" >> $GITHUB_OUTPUT
+          echo "id=$(jq -r .id ci/request.json)" >> $GITHUB_OUTPUT
+  shoot:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix: { job: '${{ fromJSON(needs.plan.outputs.jobs) }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --no-save playwright@1.63.0 && npx playwright install --with-deps chromium && (which ffmpeg || sudo apt-get install -y ffmpeg)
+      - env: { JOB: '${{ toJSON(matrix.job) }}' }
+        run: node tools/ci-shoot.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'shot-${{ matrix.job.name }}', path: out }
+  save:
+    needs: [plan, shoot]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'shot-*', path: got, merge-multiple: true }
+      - env: { ID: '${{ needs.plan.outputs.id }}' }
+        run: |
+          mkdir -p shots/$ID; [ -d got ] && cp -r got/* shots/$ID/ || true; echo "$GITHUB_RUN_ID" > shots/$ID/done.txt; rm -rf got
+          git config user.name "channel-shots"; git config user.email "actions@github.com"
+          git add -f shots; git commit -qm "Pictures: $ID"
+          for i in 1 2 3 4 5 6 7 8; do git push && break; git pull --rebase -q; sleep $((RANDOM % 5 + 1)); done

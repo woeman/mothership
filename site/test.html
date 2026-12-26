@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>One run</title><style>html,body{margin:0;height:100%;background:#000}iframe{position:fixed;inset:0;width:100%;height:100%;border:0}</style>
+<script src="js/lineup.js"></script><script>
+// Test page: test.html?id=soosh&style=... opens one game's run on its own.
+const q=new URLSearchParams(location.search),g=WOE.games.find(x=>x.id===q.get('id'));window.LOG=[];
+addEventListener('message',e=>{if(e.data&&e.data.app==='watch')LOG.push({t:Math.round(performance.now()/1000),...e.data})});
+(async()=>{await navigator.serviceWorker.register('sw.js');await navigator.serviceWorker.ready;
+if(!navigator.serviceWorker.controller)await new Promise(r=>navigator.serviceWorker.addEventListener('controllerchange',r,{once:true}));
+const f=document.createElement('iframe');f.allow='autoplay';f.src='play/'+g.id+'/'+WOE.address(g,q.get('style')||'',q.get('dpr')||1)+(q.get('add')||'');document.body.append(f);})();
+</script>
