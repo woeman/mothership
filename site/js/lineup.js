@@ -37,7 +37,7 @@ self.WOE = {
     { id: 'kaizen', name: 'Kaizen', line: 'Insurance sales as combat', wow: 1, src: 'pages:kaizen/',
       styles: [['golf', 'Tanaka-san knows a caddie', 6], ['alone', 'One stamp at a time', 6], ['neon', 'After dark in Akihabara', 6], ['waffle', 'Nodding along', 5]] },
     { id: 'nhuum', name: 'Nhuum', line: 'Every solution brings you closer', wow: 1, src: 'pages:nhuum/', query: 'haunt=2,0.35',
-      styles: [['line', 'One unbroken line', 7], ['glass', 'The order of things', 7], ['ink', 'Tribute, in ink', 7]] },
+      styles: [['line', 'One unbroken line', 4], ['glass', 'The order of things', 4], ['ink', 'Tribute, in ink', 4]] },
     { id: 'lull', name: 'Lull models', line: 'The model cabinet', wow: 1, src: 'pages:lull/', path: 'index.html', query: 'stations=1',
       styles: [['models', 'A turn around the cabinet', 3]] },
   ],
