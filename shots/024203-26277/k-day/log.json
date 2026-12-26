@@ -1,0 +1,436 @@
+{
+ "job": {
+  "name": "k-day",
+  "id": "kurrajong",
+  "style": "day",
+  "at": [
+   40,
+   100,
+   160,
+   220,
+   280,
+   340
+  ],
+  "w": 640,
+  "h": 360
+ },
+ "secs": 360,
+ "errors": [
+  "error Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ],
+ "events": [
+  {
+   "t": 7,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 3
+  },
+  {
+   "t": 21,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 21,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 26,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 7
+  },
+  {
+   "t": 39,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 1
+  },
+  {
+   "t": 39,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 40,
+   "app": "watch",
+   "event": "ready",
+   "game": "kurrajong",
+   "style": "day"
+  },
+  {
+   "t": 40,
+   "app": "watch",
+   "event": "chapter",
+   "game": "kurrajong",
+   "title": "First light over the valley"
+  },
+  {
+   "t": 47,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 68,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 78,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 88,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 98,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 100,
+   "app": "watch",
+   "event": "chapter",
+   "game": "kurrajong",
+   "title": "The flock on Top Hill"
+  },
+  {
+   "t": 107,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 115,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 121,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 129,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 137,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 144,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 146,
+   "app": "watch",
+   "event": "chapter",
+   "game": "kurrajong",
+   "title": "Homestead"
+  },
+  {
+   "t": 158,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 158,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 170,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 174,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 179,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 183,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 187,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 192,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 197,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 201,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 205,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 212,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 214,
+   "app": "watch",
+   "event": "chapter",
+   "game": "kurrajong",
+   "title": "River red gums"
+  },
+  {
+   "t": 218,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 224,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 231,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 236,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 243,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 249,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 258,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 260,
+   "app": "watch",
+   "event": "chapter",
+   "game": "kurrajong",
+   "title": "Lights on, then stars"
+  },
+  {
+   "t": 267,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 277,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 285,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 294,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 298,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 303,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 309,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 315,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 315,
+   "app": "watch",
+   "event": "ended",
+   "game": "kurrajong"
+  },
+  {
+   "t": 320,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 324,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 330,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 334,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 339,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 344,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 355,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  },
+  {
+   "t": 360,
+   "app": "watch",
+   "event": "fps",
+   "game": "kurrajong",
+   "fps": 0
+  }
+ ],
+ "frameEval": null
+}
